@@ -105,5 +105,6 @@ test-results/observability_findings.md
 | `prompts/agent_prompts.md` | Final prompts/instructions for the Traffic Controller and specialist agents |
 | `docs/MIRA_Assignment_Assistant.pdf` | Main assignment writeup covering ideation, build, program charter, and reflection |
 | `docs/screenshots/` | Langflow canvas |
+| `test-results/screenshots` | Baseline test results screenshots for T1–T12 |
 | `test-results/mira_baseline_test_results.md` | Baseline test results for T1–T12 |
 | `test-results/observability_findings.md` | Langfuse trace findings, prompt fixes, and evaluation observations |
