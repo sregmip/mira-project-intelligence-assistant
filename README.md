@@ -103,8 +103,8 @@ test-results/observability_findings.md
 | `flows/MIRA_1_0_langflow.json` | Exported Langflow workflow for the MIRA multi-agent assistant |
 | `sample-data/` | Sample project files used to test MIRA, including project description, risks, timeline, task board, and baseline inputs |
 | `prompts/agent_prompts.md` | Final prompts/instructions for the Traffic Controller and specialist agents |
-| `docs/MIRA_Assignment_Q1_Q2_Q3_Q4_Draft.docx` | Main assignment writeup covering ideation, build, program charter, and reflection |
+| `docs/MIRA_Assignment_Assistant.pdf` | Main assignment writeup covering ideation, build, program charter, and reflection |
 | `docs/architecture.md` | Architecture notes and diagram explanation |
-| `docs/screenshots/` | Langflow canvas, architecture diagrams, and observability screenshots |
+| `docs/screenshots/` | Langflow canvas |
 | `test-results/mira_baseline_test_results.md` | Baseline test results for T1–T12 |
 | `test-results/observability_findings.md` | Langfuse trace findings, prompt fixes, and evaluation observations |
